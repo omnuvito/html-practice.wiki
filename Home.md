@@ -6,7 +6,5 @@
 
 #### - [Git commands][]
 
-[Git commands]: https://bitbucket.org/Tutordoctormiami/tutor-doctor/wiki/Git%20commands
+[Git commands]: https://github.com/omnuvito/html-practice/wiki/Git-Commands
 
-#### - [User Dashboard Structure][]
-[User Dashboard Structure]: https://bitbucket.org/Tutordoctormiami/tutor-doctor/wiki/User%20dashboard%20structure
