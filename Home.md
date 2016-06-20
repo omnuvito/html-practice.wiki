@@ -2,7 +2,7 @@
 
 #### - [Project setup][]
 
-[Project setup]: https://bitbucket.org/Tutordoctormiami/tutor-doctor/wiki/Project%20setup
+[Project setup]: https://github.com/omnuvito/html-practice/wiki/Project-Setup
 
 #### - [Git commands][]
 
