@@ -5,8 +5,6 @@
 Always, before to start a project, update the **develop branch**:
 
 ```
-#!git
-
 git pull origin develop
 ```
 
@@ -16,8 +14,6 @@ You need to create branches from develop branch, for example **dashboard branch*
 
 
 ```
-#!git
-
 git checkout -b dashboard
 ```
 
@@ -27,8 +23,6 @@ To push the current changes (development) into the branch, for example **dashboa
 
 
 ```
-#!git
-
 git add -A
 
 git commit -m "commit message"
@@ -43,8 +37,6 @@ After to finish the current development, is necessary to merge it into **develop
 
 
 ```
-#!git
-
 git checkout develop
 
 git merge --no-ff dashboard
